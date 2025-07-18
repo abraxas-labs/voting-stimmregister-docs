@@ -1,11 +1,11 @@
-# Code of Conduct for participating in Abraxas VOTING
+# Code of Conduct for participating in Abraxas VOTING Stimmregister
 
 ## Introduction
 
 The cantons in Switzerland are responsible for conducting ballots on the federal and cantonal (state) level and for determining the votes. They use electronic systems for managing the ballots (ballot administration, configuration, and communication between the canton and the municipalities) and for aggregating the results determined in the municipalities.
 
 The system described in this document is a consolidation of the voter registers of the municipalities. It is synchronized each night and serves as the base for the processes of votations and elections. The software presented here is a voting register with the product name `VOTING Stimmregister` of the company Abraxas Informatik AG (`Abraxas`).
-Abraxas continuously publishes a pre-release version (Release Candidate) of the system, which contains information about the functionality, the source code and the corresponding documentation, and conducts a Bug Bounty Program. These actions together are hereinafter referred to as **The Program**".
+Abraxas continuously publishes a pre-release version (release candidate) of the system, which contains information about the functionality, the source code and the corresponding documentation, and conducts a Bug Bounty Program. These actions together are hereinafter referred to as **the Program**".
 
 The goal of the Program is to find and fix security issues and to improve the quality of the system. The cantons and Abraxas firmly believe that openness and public scrutiny will lead to a trustworthy system of high quality.
 
@@ -32,7 +32,7 @@ Abraxas runs the Bug Bounty Program with support from Bug Bounty Switzerland AG.
 
 - Participants respect the privacy and property of others and avoid destroying data or disrupting systems.
 - Participants report their findings to Abraxas through one of the offered channels.
-- Participants read the Code of Conduct and adhere to it, including responsible disclosure
+- Participants read the Code of Conduct and adhere to it, including responsible disclosure.
 
 ## Participation Rules
 
@@ -56,7 +56,7 @@ In scope for the Bug Bounty Program is a dedicated non-productive instance of th
 
 Please note that in a normal, productive setting `VOTING Stimmregister` is not exposed to the Internet.
 
-For more information about the technical details of the scope, how to access the system and the [Bug Bounty Policy](./SECURITY.md#bug-bounty-policy) please refer to the [Abraxas Bug Bounty Program Page](https://www.bugbounty.ch/abraxas/) or [GitHub](https://github.com/abraxas-labs/).
+For more information about the technical details of the scope, how to access the system and the [Bug Bounty Policy](./SECURITY.md#bug-bounty-policy), please refer to the [Abraxas Bug Bounty Program Page](https://www.bugbounty.ch/abraxas/) or [GitHub](https://github.com/abraxas-labs/).
 
 ## Submission Guidelines
 
@@ -83,9 +83,9 @@ Your submission must contain the following details:
 
 ### Rewards
 
-For legal reasons, rewards can only be obtained through the Bug Bounty Platform. Rewards are distributed at the discretion of Abraxas. Reporting a finding does not mean you have a right to bug bounty bonuses.
+For legal reasons, rewards can only be obtained through the Bug Bounty Platform. Rewards are distributed at the discretion of Abraxas. Reporting a finding does not mean you have a right to receive bug bounty bonuses.
 
-The Bug Bounty Reward Grid for this program can be found in the [Bug Bounty Policy](./SECURITY.md#reward-grid)
+The Bug Bounty reward grid for this program can be found in the [Bug Bounty Policy](./SECURITY.md#reward-grid).
 
 ## Responsible Vulnerability Disclosure
 
